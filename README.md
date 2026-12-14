@@ -73,4 +73,4 @@ java --module-path "C:\javafx-sdk-25\lib" --add-modules javafx.controls -cp out 
 ---
 
 ## 👤 Author
-**Abhijit Casano** · 
+**Abhijit Casano** 
